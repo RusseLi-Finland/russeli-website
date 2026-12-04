@@ -1,0 +1,62 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+
+import UnifiedBottomCTA from "../../components/UnifiedBottomCTA.astro";
+---
+<MainLayout canonical="/pages/meista.html" title="Meistä – RusseLi" titleEn="About us – RusseLi" active="meista" intro={false} description="Tutustu RusseLin yhteisöön, arvoihin ja toimintaperiaatteisiin.">
+  <div class="about-page">
+    <PageHero eyebrow="MEISTÄ" eyebrowEn="ABOUT US" title="Meistä" titleEn="About us" descriptionFi="RusseLi – liikuntaa, yhteisöllisyyttä ja uusia mahdollisuuksia." descriptionEn="RusseLi – sport, community and new opportunities." image="/assets/images/meista-community.png" alt="Ystävät seisovat yhdessä ja katsovat auringonlaskua" />
+
+    <section class="about-pillars wrap" aria-label="RusseLin kolme lähtökohtaa">
+      <article><img src="/assets/icons/community.svg" alt=""/><div><h2><span class="lang-fi">Avoin ja osallistava yhteisö</span><span class="lang-en">An open and inclusive community</span></h2><p><span class="lang-fi">Ihmisille eri elämäntilanteissa</span><span class="lang-en">For people in different life situations</span></p></div></article>
+      <article><img src="/assets/icons/leaf.svg" alt=""/><div><h2><span class="lang-fi">Liikunta ja hyvinvointi</span><span class="lang-en">Sport and well-being</span></h2><p><span class="lang-fi">Aktiivisuutta, tasapainoa ja arjen tukea</span><span class="lang-en">Activity, balance and everyday support</span></p></div></article>
+      <article><img src="/assets/icons/handshake.svg" alt=""/><div><h2><span class="lang-fi">Yhdessä tekeminen</span><span class="lang-en">Doing things together</span></h2><p><span class="lang-fi">Kohtaamisia, oppimista ja uusia polkuja</span><span class="lang-en">Meeting, learning and new paths</span></p></div></article>
+    </section>
+
+    <section class="why-russeli wrap" aria-labelledby="why-title">
+      <img class="why-photo" src="/assets/images/sport-blue-ball-pins.webp" alt="Sininen keilapallo keilaradalla" />
+      <div class="why-copy">
+        <h2 id="why-title"><span class="lang-fi">Miksi RusseLi?</span><span class="lang-en">Why RusseLi?</span></h2>
+        <h3><span class="lang-fi">Yhdessä syntyy enemmän.</span><span class="lang-en">Together, we can achieve more.</span></h3>
+        <p><span class="lang-fi">Jokainen ihminen tulee omalla tarinallaan. Me uskomme, että yhteiset kiinnostuksen kohteet, liikkuminen ja yhdessä tekeminen voivat avata uusia mahdollisuuksia, vahvistaa hyvinvointia ja tuoda elämään merkitystä.</span><span class="lang-en">Everyone has their own story. We believe shared interests, physical activity and doing things together can open new opportunities, strengthen well-being and bring meaning to life.</span></p>
+        <p><span class="lang-fi">RusseLi syntyi ajatuksesta, että ihmiset tarvitsevat paikan, jossa he voivat kohdata, osallistua, oppia ja kehittää uusia ideoita yhdessä.</span><span class="lang-en">RusseLi grew from the idea that people need a place to meet, participate, learn and develop new ideas together.</span></p>
+      </div>
+      <img class="why-photo" src="/assets/images/projects-growth-seedling.webp" alt="Vihreä taimi kasvaa mullasta" />
+    </section>
+
+    <section class="mission-philosophy wrap">
+      <article class="mission-card">
+        <img src="/assets/icons/movement.svg" alt="" />
+        <div><h2><span class="lang-fi">Missiomme</span><span class="lang-en">Our mission</span></h2><p><span class="lang-fi">Luomme mahdollisuuksia liikunnan, yhteisön ja yhdessä tekemisen kautta.</span><span class="lang-en">We create opportunities through physical activity, community and doing things together.</span></p><p><span class="lang-fi">RusseLi haluaa tarjota ihmisille mahdollisuuksia osallistua, oppia, kohdata muita ja löytää uusia tapoja olla mukana yhteisössä.</span><span class="lang-en">RusseLi wants to offer people opportunities to participate, learn, meet others and find new ways to be part of a community.</span></p></div>
+      </article>
+      <article class="philosophy-card">
+        <img src="/assets/icons/leaf.svg" alt="" />
+        <div><h2><span class="lang-fi">Filosofiamme</span><span class="lang-en">Our philosophy</span></h2><ul><li><span class="lang-fi">Jokaisella on annettavaa.</span><span class="lang-en">Everyone has something to give.</span></li><li><span class="lang-fi">Ihminen on enemmän kuin elämäntilanteensa.</span><span class="lang-en">A person is more than their life situation.</span></li><li><span class="lang-fi">Luomme mahdollisuuksia yhdessä.</span><span class="lang-en">We create opportunities together.</span></li></ul></div>
+      </article>
+      <blockquote><span class="quote-mark">“</span><p><span class="lang-fi">Emme lupaa ihmisille antaa parempaa elämää. Kutsumme heitä rakentamaan sitä yhdessä.</span><span class="lang-en">We do not promise people a better life. We invite them to build it together.</span></p><span class="quote-mark quote-end">”</span></blockquote>
+    </section>
+
+    <section class="about-values wrap" aria-labelledby="values-title">
+      <h2 id="values-title"><span class="lang-fi">Arvomme ja toimintaperiaatteemme</span><span class="lang-en">Our values and principles</span></h2><span class="orange-swoosh" aria-hidden="true"></span>
+      <div class="values-row">
+        <article><img src="/assets/icons/community.svg" alt=""/><h3><span class="lang-fi">Avoimuus</span><span class="lang-en">Openness</span></h3><p><span class="lang-fi">Olemme helposti lähestyttäviä ja kaikille tervetulleita.</span><span class="lang-en">We are approachable and everyone is welcome.</span></p></article>
+        <article><span class="value-symbol">⚖</span><h3><span class="lang-fi">Yhdenvertaisuus</span><span class="lang-en">Equality</span></h3><p><span class="lang-fi">Jokaisella on samat mahdollisuudet osallistua.</span><span class="lang-en">Everyone has equal opportunities to participate.</span></p></article>
+        <article><img src="/assets/icons/community.svg" alt=""/><h3><span class="lang-fi">Yhteisöllisyys</span><span class="lang-en">Community</span></h3><p><span class="lang-fi">Vahvistamme yhteenkuuluvuutta ja toisten tukemista.</span><span class="lang-en">We strengthen belonging and mutual support.</span></p></article>
+        <article><img src="/assets/icons/leaf.svg" alt=""/><h3><span class="lang-fi">Osallisuus</span><span class="lang-en">Inclusion</span></h3><p><span class="lang-fi">Jokainen voi olla mukana omalla tavallaan.</span><span class="lang-en">Everyone can take part in their own way.</span></p></article>
+        <article><img src="/assets/icons/handshake.svg" alt=""/><h3><span class="lang-fi">Kunnioitus</span><span class="lang-en">Respect</span></h3><p><span class="lang-fi">Arvostamme toisiamme, erilaisuutta ja jokaisen taustaa.</span><span class="lang-en">We value one another, diversity and every person's background.</span></p></article>
+        <article><img src="/assets/icons/community.svg" alt=""/><h3><span class="lang-fi">Yhdessä tekeminen</span><span class="lang-en">Working together</span></h3><p><span class="lang-fi">Ideat ja mahdollisuudet syntyvät yhteistyössä.</span><span class="lang-en">Ideas and opportunities grow through cooperation.</span></p></article>
+      </div>
+    </section>
+
+    <section class="about-directions wrap" aria-labelledby="directions-title">
+      <h2 id="directions-title"><span class="lang-fi">Kaksi toimintalinjaa</span><span class="lang-en">Two areas of activity</span></h2><span class="orange-swoosh" aria-hidden="true"></span>
+      <div class="direction-grid">
+        <article class="direction-card sport-direction"><img src="/assets/images/sport-bowling-ball-pins.webp" alt="Keilapallo ja keilat"/><div><h3>RusseLi Sport</h3><p><span class="lang-fi">Liikuntaa, keilausta, valmennusta ja urheilukasvatusta.</span><span class="lang-en">Physical activity, bowling, coaching and sports education.</span></p><a href="/pages/sport.html"><span class="lang-fi">Tutustu Sport-toimintaan</span><span class="lang-en">Explore Sport</span> →</a></div></article>
+        <article class="direction-card active-direction"><img src="/assets/images/community-hands-together.webp" alt="Ihmisten kädet yhdessä"/><div><h3>RusseLi Active Together</h3><p><span class="lang-fi">Kohtaamisia, yhteisöllisyyttä, osallistumista ja uusia mahdollisuuksia arkeen.</span><span class="lang-en">Connection, community, participation and new opportunities in everyday life.</span></p><a href="/pages/active-together.html"><span class="lang-fi">Tutustu Active Together -toimintaan</span><span class="lang-en">Explore Active Together</span> →</a></div></article>
+      </div>
+    </section>
+
+    <UnifiedBottomCTA image="/assets/images/community-sunset-highfive.webp" alt="Yhteistyötä ja uusia mahdollisuuksia" titleFi="Avoin tulevaisuus" titleEn="An open future" descriptionFi="RusseLi ei ole suljettu kokonaisuus. Haluamme kehittää toimintaamme yhdessä ihmisten, yhdistysten, urheiluseurojen, yritysten ja muiden kumppaneiden kanssa." descriptionEn="RusseLi is not a closed concept. We want to develop our activities together with people, associations, sports clubs, companies and other partners." href="/pages/yhteistyo.html" buttonFi="Yhteistyömahdollisuudet" buttonEn="Cooperation opportunities" />
+  </div>
+</MainLayout>

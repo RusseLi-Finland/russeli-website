@@ -1,0 +1,4 @@
+---
+const { image, alt = "", status, statusClass = "prep", title, description } = Astro.props;
+---
+<article class="project-card"><img src={image} alt={alt} /><div class="project-body"><span class={`status ${statusClass}`}>{status}</span><h3>{title}</h3><p>{description}</p></div></article>

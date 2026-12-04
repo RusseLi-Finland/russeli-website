@@ -1,0 +1,62 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+
+import UnifiedBottomCTA from "../../components/UnifiedBottomCTA.astro";
+---
+  <MainLayout canonical="/pages/sport.html" title="RusseLi Sport – RusseLi" titleEn="RusseLi Sport – RusseLi" active="sport" intro={false} description="RusseLi Sport tarjoaa keilausta, valmennusta, urheilukasvatusta ja yhteisöllistä toimintaa." image="/assets/images/sport-hero-team.webp">
+  <div class="sport-page">
+    <PageHero eyebrow="RUSSELI SPORT" title="RusseLi Sport" titleEn="RusseLi Sport" descriptionFi="Keilailua, valmennusta ja urheilullista kasvua." descriptionEn="Bowling, coaching and sporting development." image="/assets/images/sport-hero-team.webp" alt="RusseLi Sport -joukkue keilahallissa" />
+
+    <section class="sport-pillars wrap" aria-label="RusseLi Sportin painopisteet">
+      <article><img src="/assets/icons/star.svg" alt=""/><div><h2 class="lang-fi">Keilaus</h2><h2 class="lang-en">Bowling</h2></div></article>
+      <article><img src="/assets/icons/community.svg" alt=""/><div><h2 class="lang-fi">Valmennus</h2><h2 class="lang-en">Coaching</h2></div></article>
+      <article><span class="sport-symbol">🏆</span><div><h2 class="lang-fi">Kilpailut</h2><h2 class="lang-en">Competitions</h2></div></article>
+      <article><img src="/assets/icons/leaf.svg" alt=""/><div><h2 class="lang-fi">Urheilukasvatus</h2><h2 class="lang-en">Sports education</h2></div></article>
+      <article><img src="/assets/icons/heart.svg" alt=""/><div><h2 class="lang-fi">Hyvinvointi</h2><h2 class="lang-en">Well-being</h2></div></article>
+      <article><img src="/assets/icons/community.svg" alt=""/><div><h2 class="lang-fi">Yhteisö</h2><h2 class="lang-en">Community</h2></div></article>
+    </section>
+
+    <section class="sport-feature-grid wrap">
+      <article class="sport-feature sport-feature-club">
+        <div><h2>RusseLi Bowling Club</h2><p><span class="lang-fi">Säännölliset harjoitukset lapsille ja nuorille – taitoa, kehitystä ja liikunnan iloa.</span><span class="lang-en">Regular training for children and young people – skills, development and the joy of movement.</span></p>
+          <ul><li><span class="lang-fi">Ohjattu ja tavoitteellinen harjoittelu</span><span class="lang-en">Guided, goal-oriented training</span></li><li><span class="lang-fi">Yksilöllinen kehittyminen</span><span class="lang-en">Individual development</span></li><li><span class="lang-fi">Turvallinen ja kannustava ympäristö</span><span class="lang-en">A safe and encouraging environment</span></li><li><span class="lang-fi">Mahdollisuus kilpailla</span><span class="lang-en">Opportunities to compete</span></li></ul>
+          <a class="sport-light-button" href="/pages/yhteystiedot.html"><span class="lang-fi">Tutustu Bowling Clubiin</span><span class="lang-en">Explore Bowling Club</span> <span>→</span></a>
+        </div>
+      </article>
+      <article class="sport-feature sport-feature-all">
+        <div><h2><span class="lang-fi">Keilaus kaikille</span><span class="lang-en">Bowling for everyone</span></h2><p><span class="lang-fi">Keilaus on monipuolinen, helposti lähestyttävä ja sopii kaikenikäisille.</span><span class="lang-en">Bowling is versatile, accessible and suitable for all ages.</span></p>
+          <ul><li><span class="lang-fi">Aloittelijoille ja harrastajille</span><span class="lang-en">For beginners and hobby bowlers</span></li><li><span class="lang-fi">Perheille ja ystäväryhmille</span><span class="lang-en">For families and groups of friends</span></li><li><span class="lang-fi">Työyhteisöille ja ryhmille</span><span class="lang-en">For workplaces and groups</span></li><li><span class="lang-fi">Matalan kynnyksen osallistuminen</span><span class="lang-en">Easy, low-threshold participation</span></li></ul>
+          <a class="sport-light-button" href="/pages/yhteystiedot.html"><span class="lang-fi">Tule mukaan keilaamaan</span><span class="lang-en">Come bowling with us</span> <span>→</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="sport-benefits wrap">
+      <article><img src="/assets/icons/heart.svg" alt=""/><div><h2><span class="lang-fi">Keilaus ja hyvinvointi</span><span class="lang-en">Bowling and well-being</span></h2><p><span class="lang-fi">Liikettä, tasapainoa, keskittymistä ja hyvää mieltä – keilaus tukee sekä fyysistä että henkistä hyvinvointia.</span><span class="lang-en">Movement, balance, focus and good spirits – bowling supports physical and mental well-being.</span></p></div></article>
+      <article><img src="/assets/icons/leaf.svg" alt=""/><div><h2><span class="lang-fi">Lasten ja nuorten urheilukasvatus</span><span class="lang-en">Sports education for children and young people</span></h2><p><span class="lang-fi">Tuemme lasten ja nuorten kokonaisvaltaista kasvua liikunnan, harjoittelun ja yhteisöllisyyden kautta.</span><span class="lang-en">We support the holistic growth of children and young people through movement, training and community.</span></p></div></article>
+      <article><img src="/assets/icons/star.svg" alt=""/><div><h2><span class="lang-fi">Valmennus ja kilpailutoiminta</span><span class="lang-en">Coaching and competitions</span></h2><p><span class="lang-fi">Mahdollisuus kehittyä ohjatusti, asettaa tavoitteita ja osallistua kilpailuihin oman tason mukaan.</span><span class="lang-en">Opportunities to develop with guidance, set goals and compete at your own level.</span></p></div></article>
+    </section>
+
+    <section class="sport-audience-wrap">
+      <div class="sport-audience-layout wrap">
+        <div class="sport-audience">
+          <h2 class="sport-section-title"><span class="lang-fi">Toimintamme kohderyhmät</span><span class="lang-en">Our groups</span></h2>
+          <div class="sport-audience-grid">
+            <article><img src="/assets/images/audience-lapset.webp" alt="Lapsi keilaa ja pitää sinistä keilapalloa"/><span class="audience-label green">♧ <span class="lang-fi">Lapset</span><span class="lang-en">Children</span></span><p><span class="lang-fi">Liikunnan ilo, taidot ja hyvä harrastuspohja.</span><span class="lang-en">The joy of movement, skills and a positive start to hobbies.</span></p></article>
+            <article><img src="/assets/images/audience-nuoret.webp" alt="Nuoret keilaamassa yhdessä"/><span class="audience-label yellow">◎ <span class="lang-fi">Nuoret</span><span class="lang-en">Young people</span></span><p><span class="lang-fi">Kehitys, tavoitteet ja mahdollisuus kilpailla.</span><span class="lang-en">Development, goals and opportunities to compete.</span></p></article>
+            <article><img src="/assets/images/audience-aikuiset.webp" alt="Aikuiset keilaamassa yhdessä"/><span class="audience-label purple">♙ <span class="lang-fi">Aikuiset</span><span class="lang-en">Adults</span></span><p><span class="lang-fi">Harrastus, hyvinvointi ja yhteinen aika.</span><span class="lang-en">A hobby, well-being and shared time.</span></p></article>
+            <article><img src="/assets/images/audience-seniorit.webp" alt="Seniorit keilaamassa yhdessä"/><span class="audience-label orange">♧ <span class="lang-fi">Seniorit</span><span class="lang-en">Seniors</span></span><p><span class="lang-fi">Aktiivinen arki, liikunta ja hyvinvointi.</span><span class="lang-en">An active everyday life, movement and well-being.</span></p></article>
+          </div>
+        </div>
+        <aside class="sport-partners">
+          <div class="sport-partner-heading"><img src="/assets/icons/handshake.svg" alt=""/><div><h2><span class="lang-fi">Yhteistyö ja kumppanit</span><span class="lang-en">Cooperation and partners</span></h2><p><span class="lang-fi">Teemme yhteistyötä keilailun, liikunnan ja hyvinvoinnin parissa toimivien tahojen kanssa.</span><span class="lang-en">We work with organisations involved in bowling, physical activity and well-being.</span></p></div></div>
+          <ul><li><span class="lang-fi">Keilailuseurat ja liitot</span><span class="lang-en">Bowling clubs and federations</span></li><li><span class="lang-fi">Koulut ja oppilaitokset</span><span class="lang-en">Schools and educational institutions</span></li><li><span class="lang-fi">Kunnat ja kaupungit</span><span class="lang-en">Municipalities and cities</span></li><li><span class="lang-fi">Yritykset ja yhteisöt</span><span class="lang-en">Companies and communities</span></li></ul>
+          <a class="sport-dark-button" href="/pages/yhteistyo.html"><span class="lang-fi">Tutustu yhteistyömahdollisuuksiin</span><span class="lang-en">Explore cooperation opportunities</span> <span>→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <UnifiedBottomCTA image="/assets/images/sport-bottom-highfive.webp" alt="Yhteinen onnistumisen hetki" titleFi="Liikuntaa, taitoja ja uusia onnistumisia." titleEn="Movement, skills and new achievements." descriptionFi="Kasvetaan yhdessä urheilun kautta." descriptionEn="Let’s grow together through sport." href="/pages/yhteystiedot.html" buttonFi="Tule mukaan!" buttonEn="Join us!" />
+  </div>
+</MainLayout>

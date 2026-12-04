@@ -1,0 +1,33 @@
+---
+interface Props {
+  image?: string;
+  alt?: string;
+  titleFi: string;
+  titleEn: string;
+  descriptionFi?: string;
+  descriptionEn?: string;
+  href: string;
+  buttonFi: string;
+  buttonEn: string;
+}
+const {
+  image = "/assets/images/community-sunset-highfive.webp",
+  alt = "Yhteinen kohtaaminen",
+  titleFi, titleEn, descriptionFi = "", descriptionEn = "", href, buttonFi, buttonEn,
+} = Astro.props;
+---
+<section class="site-bottom-cta" aria-label="RusseLi – tule mukaan">
+  <div class="site-bottom-cta__photo">
+    <img src={image} alt={alt} loading="lazy" width="900" height="500" />
+  </div>
+  <div class="site-bottom-cta__panel">
+    <div class="site-bottom-cta__copy">
+      <h2><span class="lang-fi">{titleFi}</span><span class="lang-en">{titleEn}</span></h2>
+      {descriptionFi && <p class="lang-fi">{descriptionFi}</p>}
+      {descriptionEn && <p class="lang-en">{descriptionEn}</p>}
+    </div>
+    <div class="site-bottom-cta__action">
+      <a href={href} class="btn btn-orange"><span class="lang-fi">{buttonFi}</span><span class="lang-en">{buttonEn}</span> →</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,13 @@
+---
+const { eyebrow, eyebrowEn = eyebrow, title, titleEn = title, descriptionFi, descriptionEn, image, alt = "" } = Astro.props;
+---
+<section class="unified-page-hero" aria-label={eyebrow}>
+  <div class="unified-page-hero-inner">
+    <div class="unified-page-hero-copy">
+      <div class="eyebrow"><span class="lang-fi">{eyebrow}</span><span class="lang-en">{eyebrowEn}</span></div>
+      <h1><span class="lang-fi">{title}</span><span class="lang-en">{titleEn}</span></h1>
+      <p><span class="lang-fi">{descriptionFi}</span><span class="lang-en">{descriptionEn}</span></p>
+    </div>
+    <img src={image} alt={alt} />
+  </div>
+</section>

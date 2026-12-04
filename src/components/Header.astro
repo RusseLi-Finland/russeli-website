@@ -1,0 +1,13 @@
+---
+import { navigation } from "../data/navigation";
+const { active = "" } = Astro.props;
+---
+<header class="site-header"><div class="wrap nav">
+  <a class="brand" href="/" aria-label="RusseLi Etusivu"><img src="/assets/logos/russeli-main-cream.webp" alt="RusseLi" /></a>
+  <button class="mobile-toggle" aria-label="Avaa päävalikko" data-aria-fi="Avaa päävalikko" data-aria-en="Open main menu" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="primary-navigation">☰</button>
+  <nav id="primary-navigation" class="navlinks" aria-label="Päävalikko" data-aria-fi="Päävalikko" data-aria-en="Main menu">
+    {navigation.map((link) => <a href={link.href} aria-current={active === link.key ? "page" : undefined}><span class="lang-fi">{link.fi}</span><span class="lang-en">{link.en}</span></a>)}
+    <a class="support-link" href="/pages/tuki.html">♥ <span class="lang-fi">Tue toimintaamme</span><span class="lang-en">Support us</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Valitse kieli / Choose language"><button data-lang="fi" class="active" aria-pressed="true">FI</button><span>|</span><button data-lang="en" aria-pressed="false">EN</button></div>
+</div></header>

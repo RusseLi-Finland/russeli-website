@@ -1,0 +1,9 @@
+---
+import { navigation } from "../data/navigation";
+const footerLinks = navigation.filter((link) => link.key !== "index");
+---
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+  <img class="footer-logo" src="/assets/logos/russeli-compact-rl-navy.webp" alt="RusseLi RL" />
+  <p><strong>RusseLi</strong><br /><span class="lang-fi">Liikuntaa, yhteisöllisyyttä ja uusia mahdollisuuksia – yhdessä.</span><span class="lang-en">Movement, community and new opportunities – together.</span></p>
+  <nav class="footer-links" aria-label="Alatunnisteen linkit">{footerLinks.map((link) => <a href={link.href}><span class="lang-fi">{link.fi}</span><span class="lang-en">{link.en}</span></a>)}<a href="/pages/tuki.html"><span class="lang-fi">Tue toimintaamme</span><span class="lang-en">Support us</span></a></nav>
+</div></div><div class="footer-copyright-band"><div class="wrap"><div class="copyright">© <span data-year>2026</span> RusseLi · Vantaa, Finland</div></div></div></footer>

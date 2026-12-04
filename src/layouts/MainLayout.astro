@@ -1,0 +1,54 @@
+---
+import "../styles/site.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+const {
+  title = "RusseLi",
+  titleEn = title,
+  description = "RusseLi – liikuntaa, yhteisöllisyyttä ja uusia mahdollisuuksia yhdessä.",
+  active = "",
+  intro = false,
+  canonical = "",
+  noindex = false,
+  image = "/assets/logos/russeli-main-cream.webp",
+} = Astro.props;
+const siteUrl = "https://russeli.fi";
+const pageTitle = title.includes("RusseLi") ? title : `${title} | RusseLi`;
+const pageTitleEn = titleEn.includes("RusseLi") ? titleEn : `${titleEn} | RusseLi`;
+const canonicalUrl = new URL(canonical || Astro.url.pathname, siteUrl).toString();
+const socialImage = new URL(image, siteUrl).toString();
+---
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10294d" />
+    <meta name="description" content={description} />
+    <meta name="robots" content={noindex ? "noindex,nofollow" : "index,follow"} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RusseLi" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" />
+    <title data-title-fi={pageTitle} data-title-en={pageTitleEn}>{pageTitle}</title>
+    <link rel="icon" href="/assets/logos/russeli-compact-rl-cream.webp" type="image/webp" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Siirry sisältöön / Skip to content</a>
+    {intro && <div class="intro-overlay" id="brand-intro" aria-hidden="true"><img src="/assets/animation/rl-intro.gif" alt="" /></div>}
+    <Header active={active} />
+    <main id="main-content" tabindex="-1"><slot /></main>
+    <Footer />
+    <script is:inline src="/js/site.js"></script>
+  </body>
+</html>
